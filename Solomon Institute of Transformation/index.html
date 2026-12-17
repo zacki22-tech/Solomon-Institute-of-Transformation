@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solomon Institute of Transformation | Nursery to Grade 6 in Marigondon, Lapu-Lapu City</title>
+<meta name="description" content="Solomon Institute of Transformation, Air Force Village, Marigondon, Lapu-Lapu City. Nursery to Grade 6. View our school profile, location map and online enrollment form.">
+<!-- GOOGLE SEARCH CONSOLE: paste your verification meta tag on the line below -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top"><img class="seal" src="logo.png" alt="">Solomon Institute of Transformation</a>
+    <nav><a href="#about">About</a><a href="#programs">Programs</a><a href="#location">Location</a><a href="#enroll">Enroll</a></nav>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="wrap">
+    <div>
+    <span class="tag">Nursery to Grade 6 · Lapu-Lapu City · Est. 2013</span>
+    <h1>Where learning builds character</h1>
+    <p>A private school in Marigondon focused on moral transformation, where learning is meant to be fun and meaningful.</p>
+    <a class="btn" href="#enroll">Enroll online</a>
+    <a class="btn ghost" href="#location">Find our campus</a>
+    </div>
+    <img class="logo" src="logo.png" alt="Solomon Institute of Transformation logo, established 2013">
+  </div>
+</div>
+
+<section id="about" class="alt">
+  <div class="wrap">
+    <h2>About our school</h2>
+    <p class="lead">Solomon Institute of Transformation serves young learners and their families in Air Force Village, Marigondon.</p>
+    <!-- DRAFT TEXT: replace with the school's official mission, vision and values -->
+    <div class="grid">
+      <div class="card"><h3>Mission</h3><p>To give every child a caring, quality education that develops knowledge, good character and a love of learning.</p></div>
+      <div class="card"><h3>Vision</h3><p>Learners who grow into responsible people and bring positive change to their families and communities.</p></div>
+      <div class="card"><h3>Core values</h3><p>Integrity, respect, responsibility, compassion and excellence.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="programs">
+  <div class="wrap">
+    <h2>Programs</h2>
+    <p class="lead">A path from a child's first school days to the end of elementary.</p>
+    <div class="grid">
+      <div class="card"><h3>Preschool</h3><p>Nursery and Kindergarten: early literacy, numbers, play and social skills.</p></div>
+      <div class="card"><h3>Primary</h3><p>Grades 1 to 3: strong foundations in reading, writing, mathematics and values.</p></div>
+      <div class="card"><h3>Intermediate</h3><p>Grades 4 to 6: deeper study, independence and preparation for junior high school.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="location" class="alt">
+  <div class="wrap">
+    <h2>Visit us</h2>
+    <p class="lead">Air Force Village, Panas, Marigondon, Lapu-Lapu City 6015, Cebu</p>
+    <iframe class="map" title="Map showing Solomon Institute of Transformation" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen
+      src="https://www.google.com/maps?q=10.2728266,123.9688223&z=17&output=embed"></iframe>
+    <p><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=10.2728266,123.9688223">Get directions</a></p>
+    <div class="facts">
+      <div><b>Phone</b><a href="tel:+639274475105">0927-447-5105</a><br><a href="tel:+63322734019">(032) 273-4019</a></div>
+      <div><b>Office hours</b>Monday to Friday<br>7:30 AM to 4:30 PM</div>
+      <div><b>Facebook</b><a target="_blank" rel="noopener" href="https://www.facebook.com/solomonites">facebook.com/solomonites</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="enroll">
+  <div class="wrap">
+    <h2>Online enrollment</h2>
+    <p class="lead">Send us your details and the school will contact you about requirements and next steps.</p>
+    <form id="enrollForm" action="/api/enroll" method="POST">
+      <input type="text" name="website" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label>Learner's full name<input name="learner" required maxlength="120"></label>
+      <label>Grade level applying for
+        <select name="grade" required>
+          <option value="">Choose a level</option><option>Nursery</option><option>Kindergarten</option><option>Grade 1</option><option>Grade 2</option><option>Grade 3</option><option>Grade 4</option><option>Grade 5</option><option>Grade 6</option>
+        </select>
+      </label>
+      <label>Parent or guardian name<input name="parent" required maxlength="120" autocomplete="name"></label>
+      <label>Mobile number<input name="mobile" type="tel" required maxlength="30" autocomplete="tel"></label>
+      <label>Email address<input name="email" type="email" maxlength="160" autocomplete="email"></label>
+      <label>Home barangay<input name="barangay" maxlength="120"></label>
+      <label class="full">Message or questions<textarea name="message" rows="3" maxlength="2000"></textarea></label>
+      <label class="full check"><input type="checkbox" name="consent" value="yes" required><span>I am the parent or guardian, and I agree that the school may use these details to process this enrollment inquiry.</span></label>
+      <div class="full"><button class="btn" type="submit">Send enrollment</button><p id="formNote" class="note" role="status"></p></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">© <span id="yr">2026</span> Solomon Institute of Transformation · Marigondon, Lapu-Lapu City, Cebu</div></footer>
+<script src="script.js"></script>
+</body>
+</html>
